@@ -241,7 +241,7 @@ async function run() {
             ? `<img src="https://img.shields.io/badge/${encodeURIComponent(repo.language)}-050805?style=flat-square&logoColor=00ff41" alt="${repo.language}" />`
             : '';
         }
-        const starBadge = `<img src="https://img.shields.io/github/stars/${USERNAME}/${repo.name}?style=flat-square&label=★&labelColor=050805&color=ffb000" alt="Stars" />`;
+        const starBadge = `<img src="https://img.shields.io/github/stars/${USERNAME}/${repo.name}?style=flat-square&label=stars&labelColor=050805&color=ffb000" alt="Stars" />`;
 
         featuredHtml += `    <td width="50%" valign="top">\n`;
         featuredHtml += `      <sub><b><code>${tag}</code></b></sub>\n`;

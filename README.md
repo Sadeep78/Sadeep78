@@ -114,7 +114,7 @@
         <img src="https://img.shields.io/badge/Python-050805?style=flat-square&logo=python&logoColor=00ff41" alt="Python" />
         <img src="https://img.shields.io/badge/FastMCP-050805?style=flat-square&logo=anthropic&logoColor=00e5ff" alt="FastMCP" />
         <img src="https://img.shields.io/badge/PDPA_AUDIT-003b00?style=flat-square" alt="PDPA Audit" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/pdpa-audit-mcp?style=flat-square&label=★&labelColor=050805&color=ffb000" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/pdpa-audit-mcp?style=flat-square&label=stars&labelColor=050805&color=ffb000" alt="Stars" />
       </p>
       <a href="https://github.com/Sadeep78/pdpa-audit-mcp"><b><code>$ open --repo ⟶</code></b></a>
     </td>
@@ -126,7 +126,7 @@
         <img src="https://img.shields.io/badge/Kotlin-050805?style=flat-square&logo=kotlin&logoColor=00e5ff" alt="Kotlin" />
         <img src="https://img.shields.io/badge/Android-050805?style=flat-square&logo=android&logoColor=00ff41" alt="Android" />
         <img src="https://img.shields.io/badge/HARDENED-003b00?style=flat-square" alt="Hardened" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/peregrine-geo?style=flat-square&label=★&labelColor=050805&color=ffb000" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/peregrine-geo?style=flat-square&label=stars&labelColor=050805&color=ffb000" alt="Stars" />
       </p>
       <a href="https://github.com/Sadeep78/peregrine-geo"><b><code>$ open --repo ⟶</code></b></a>
     </td>
@@ -141,7 +141,7 @@
         <img src="https://img.shields.io/badge/TypeScript-050805?style=flat-square&logo=typescript&logoColor=00e5ff" alt="TypeScript" />
         <img src="https://img.shields.io/badge/Three.js-050805?style=flat-square&logo=threedotjs&logoColor=ffb000" alt="Three.js" />
         <img src="https://img.shields.io/badge/AVR_SIM-003b00?style=flat-square&logo=arduino&logoColor=00ff41" alt="AVR Sim" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/learn-arduino-pro?style=flat-square&label=★&labelColor=050805&color=ffb000" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/learn-arduino-pro?style=flat-square&label=stars&labelColor=050805&color=ffb000" alt="Stars" />
       </p>
       <a href="https://github.com/Sadeep78/learn-arduino-pro"><b><code>$ open --repo ⟶</code></b></a>
     </td>
@@ -153,7 +153,7 @@
         <img src="https://img.shields.io/badge/TypeScript-050805?style=flat-square&logo=typescript&logoColor=00e5ff" alt="TypeScript" />
         <img src="https://img.shields.io/badge/Next.js-050805?style=flat-square&logo=nextdotjs&logoColor=00ff41" alt="Next.js" />
         <img src="https://img.shields.io/badge/AI_ENGINE-3b2500?style=flat-square" alt="AI Engine" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/foodsense?style=flat-square&label=★&labelColor=050805&color=ffb000" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/foodsense?style=flat-square&label=stars&labelColor=050805&color=ffb000" alt="Stars" />
       </p>
       <a href="https://github.com/Sadeep78/foodsense"><b><code>$ open --repo ⟶</code></b></a>
     </td>
@@ -168,7 +168,7 @@
         <img src="https://img.shields.io/badge/Express.js-050805?style=flat-square&logo=express&logoColor=00e5ff" alt="Express.js" />
         <img src="https://img.shields.io/badge/MySQL-050805?style=flat-square&logo=mysql&logoColor=ffb000" alt="MySQL" />
         <img src="https://img.shields.io/badge/REST_API-003b00?style=flat-square" alt="REST API" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/travel-website?style=flat-square&label=★&labelColor=050805&color=ffb000" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/travel-website?style=flat-square&label=stars&labelColor=050805&color=ffb000" alt="Stars" />
       </p>
       <a href="https://github.com/Sadeep78/travel-website"><b><code>$ open --repo ⟶</code></b></a>
     </td>
@@ -181,7 +181,7 @@
         <img src="https://img.shields.io/badge/Spring_Boot-050805?style=flat-square&logo=springboot&logoColor=00ff41" alt="Spring Boot" />
         <img src="https://img.shields.io/badge/MySQL-050805?style=flat-square&logo=mysql&logoColor=00e5ff" alt="MySQL" />
         <img src="https://img.shields.io/badge/RBAC-003b00?style=flat-square" alt="RBAC" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/bakery-dashboard?style=flat-square&label=★&labelColor=050805&color=ffb000" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/bakery-dashboard?style=flat-square&label=stars&labelColor=050805&color=ffb000" alt="Stars" />
       </p>
       <a href="https://github.com/Sadeep78/bakery-dashboard"><b><code>$ open --repo ⟶</code></b></a>
     </td>
@@ -195,7 +195,7 @@
         <img src="https://img.shields.io/badge/Python-050805?style=flat-square&logo=python&logoColor=00ff41" alt="Python" />
         <img src="https://img.shields.io/badge/VULN_SCAN-450a1b?style=flat-square" alt="Vuln Scan" />
         <img src="https://img.shields.io/badge/AUTOMATION-003b00?style=flat-square" alt="Automation" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/vulnpulse?style=flat-square&label=★&labelColor=050805&color=ffb000" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/vulnpulse?style=flat-square&label=stars&labelColor=050805&color=ffb000" alt="Stars" />
       </p>
       <a href="https://github.com/Sadeep78/vulnpulse"><b><code>$ open --repo ⟶</code></b></a>
     </td>
@@ -207,7 +207,7 @@
         <img src="https://img.shields.io/badge/CodeFuse_3.0-003344?style=flat-square" alt="CodeFuse 3.0" />
         <img src="https://img.shields.io/badge/SPEED_RUN-3b2500?style=flat-square" alt="Speed Run" />
         <img src="https://img.shields.io/badge/SOLO_OPS-050805?style=flat-square" alt="Solo Ops" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/OneManArmy.exe?style=flat-square&label=★&labelColor=050805&color=ffb000" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/OneManArmy.exe?style=flat-square&label=stars&labelColor=050805&color=ffb000" alt="Stars" />
       </p>
       <a href="https://github.com/Sadeep78/OneManArmy.exe"><b><code>$ open --repo ⟶</code></b></a>
     </td>
