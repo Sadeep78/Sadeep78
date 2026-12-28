@@ -1,150 +1,218 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,14,26,38&height=220&section=header&text=Sadeep%20Sasanka&fontSize=42&fontAlignY=36&animation=twinkling&desc=Business%20Analyst%20%7C%20Project%20Manager%20%7C%20Enterprise%20Architect%20%7C%20Full-Stack%20Developer&descAlignY=60" width="100%" alt="Sadeep Sasanka Banner" />
+<!-- Header Banner · Emerald Obsidian Theme -->
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:042f2e,50:0f766e,100:10b981&height=210&section=header&text=SADEEP%20SASANKA&fontSize=44&fontColor=ecfdf5&fontAlignY=40&animation=fadeIn&desc=FULL-STACK%20%E2%80%A2%20BUSINESS%20ANALYSIS%20%E2%80%A2%20ARCHITECTURE%20%E2%80%A2%20AGILE&descAlignY=66&descSize=15&descColor=a7f3d0" width="100%" alt="Sadeep Sasanka" />
 
-<!-- Dynamic Animated Typing -->
+<!-- Animated Monospace Subtitle -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Business+Analyst+%26+Requirements+Engineer;Project+Manager+%26+Agile+Practitioner;Enterprise+Architect+%26+System+Designer;Full-Stack+Developer+%26+Software+Engineer;Turning+Complex+Ideas+into+Scalable+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1100&color=10B981&center=true&vCenter=true&width=700&lines=%3E_Full-Stack+Developer+%7C+End-to-End+Delivery;%3E_Business+Analyst+%7C+Strategy+to+Specs;%3E_Project+Manager+%7C+Agile+Scrum+Master;%3E_Enterprise+Architect+%7C+Scalable+Systems;%3E_Turning+Ideas+into+Digital+Products" alt="Typing SVG" />
 </a>
-
-<p align="center">
-  <b>📍 Galle, Sri Lanka 🇱🇰 &nbsp;|&nbsp; 📊 Business Analyst &nbsp;|&nbsp; 🎯 Project Manager &nbsp;|&nbsp; 🏛️ Enterprise Architect &nbsp;|&nbsp; 💻 Full-Stack Developer</b>
-</p>
-
-<!-- Quick Action Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sadeep-sasanka-618a951b8)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7B2CBF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sadeep.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sadeep78)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/Sadeep78)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sasankasadeep78@gmail.com)
 
 <br/>
 
-<!-- Live Metrics -->
-[![Profile Views](https://views.igorkowalczyk.dev/api/badge/Sadeep78?style=flat&color=007ec6)](https://github.com/Sadeep78)
-[![Followers](https://img.shields.io/github/followers/Sadeep78?label=Followers&style=flat&color=238636)](https://github.com/Sadeep78)
-[![Public Repos](https://img.shields.io/badge/Repositories-17-blue?style=flat&logo=github)](https://github.com/Sadeep78?tab=repositories)
+<!-- Primary Action Bar -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=06b6d4)](https://linkedin.com/in/sadeep-sasanka-618a951b8)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=10b981)](https://sadeep.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=e6edf3)](https://github.com/Sadeep78)
+[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=f59e0b)](mailto:sasankasadeep78@gmail.com)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-161b22?style=for-the-badge&logo=buymeacoffee&logoColor=f59e0b)](https://buymeacoffee.com/Sadeep78)
+
+<br/>
+
+<!-- Compact Live Metrics Strip -->
+[![Profile Views](https://views.igorkowalczyk.dev/api/badge/Sadeep78?style=flat&color=10b981)](https://github.com/Sadeep78)
+[![Followers](https://img.shields.io/github/followers/Sadeep78?label=Followers&style=flat&labelColor=161b22&color=06b6d4)](https://github.com/Sadeep78?tab=followers)
+[![Public Repos](https://img.shields.io/badge/Repositories-17-10b981?style=flat&labelColor=161b22&logo=github&logoColor=10b981)](https://github.com/Sadeep78?tab=repositories)
+![Location](https://img.shields.io/badge/Galle%2C_Sri_Lanka-f59e0b?style=flat&labelColor=161b22&logo=googlemaps&logoColor=f59e0b)
 
 </div>
 
 ---
 
-### 💫 About Me
+## `01` · Profile Snapshot
 
-* 📊 **Business Analysis**: Specializing in requirement elicitation, business process modeling, stakeholder communication, gap analysis, and converting complex organizational needs into clear technical specifications.
-* 🎯 **Project Management**: Experienced in managing project lifecycles using **Agile / Scrum** methodologies, sprint planning, milestone tracking, and cross-functional team coordination.
-* 🏛️ **Enterprise Architecture**: Designing scalable enterprise systems, structured domain models, robust relational database architectures (ERD), and UML workflows.
-* 💻 **Full-Stack Development**: Hands-on expertise building performant web applications, secure RESTful APIs, and database solutions using modern frameworks and tools.
-* 🚀 **Driving Value**: Dedicated to aligning business strategy with technology execution to deliver high-impact, scalable, and user-centric digital solutions.
+```yaml
+name: Sadeep Sasanka
+location: Galle, Sri Lanka 🇱🇰
+roles:
+  - Full-Stack Developer
+  - Business Analyst
+  - Project Manager & Agile Scrum Master
+  - Enterprise Architect
+focus:
+  - Scalable Enterprise & Cloud-Ready Web Systems
+  - Requirements Engineering & Process Modeling
+  - Privacy, Security & Compliance Tooling (PDPA / AppSec)
+website: https://sadeep.vercel.app
+motto: "Aligning business strategy with clean, resilient architecture."
+```
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b>📊 Business Analysis</b><br/>
+      <sub>Requirement elicitation, gap analysis, stakeholder alignment, BPMN & process modeling, converting complex goals into crystal-clear specs.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>📋 Project Management & Agile</b><br/>
+      <sub>End-to-end delivery lifecycle with Agile / Scrum practices, sprint planning, backlog prioritization, risk tracking & team coordination.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🏛️ Enterprise Architecture</b><br/>
+      <sub>Scalable system design, domain modeling, relational database schemas (ERD), UML workflows, and clean maintainable patterns.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>💻 Full-Stack Engineering</b><br/>
+      <sub>Production APIs, interactive web UIs, mobile/IoT tooling & automated testing with TypeScript, Python, Java, Kotlin & SQL.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🛠️ Technical Skills & Tooling
+## `02` · Tech Arsenal
 
-| Domain | Technologies & Frameworks |
-| :--- | :--- |
-| **💻 Programming Languages** | <!-- DYNAMIC_LANGUAGES:START --> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/SQL-025E8C?style=flat-square&logo=database&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> <!-- DYNAMIC_LANGUAGES:END --> |
-| **🌐 Backend & Frameworks** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white) ![FastMCP](https://img.shields.io/badge/FastMCP-8A2BE2?style=flat-square&logo=anthropic&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
-| **🗄️ Databases & Modeling** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC292B?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
-| **🛠️ DevOps & Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
-| **📐 Concepts & Practices** | `System Architecture` `Relational Database Design` `UML & Activity Diagrams` `RESTful APIs` `Agile/Scrum` `Object-Oriented Programming (OOP)` `Privacy & Compliance` |
+<div align="center">
+
+**Languages**
+<br/>
+<img src="https://skillicons.dev/icons?i=java,py,kotlin,ts,js,cpp,html,css&theme=dark" alt="Languages" />
+
+<br/><br/>
+
+**Frameworks & Backend**
+<br/>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,react,nextjs,vite,threejs,tailwind&theme=dark" alt="Frameworks and Backend" />
+
+<br/><br/>
+
+**Databases, Cloud & Tooling**
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,github,androidstudio,postman,figma,vscode,idea,vercel&theme=dark" alt="Databases and Tools" />
+
+<br/><br/>
+
+<!-- DYNAMIC_LANGUAGES:START --> <img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=f59e0b" alt="Java" /> <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=10b981" alt="Python" /> <img src="https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=a78bfa" alt="Kotlin" /> <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=06b6d4" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=f59e0b" alt="JavaScript" /> <img src="https://img.shields.io/badge/C++-161b22?style=flat-square&logo=c%2B%2B&logoColor=06b6d4" alt="C++" /> <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=10b981" alt="SQL" /> <img src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=f97316" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css3&logoColor=06b6d4" alt="CSS3" /> <!-- DYNAMIC_LANGUAGES:END -->
+
+<br/>
+
+`System Architecture` · `Relational Database Design` · `UML & ERD` · `RESTful APIs` · `Agile / Scrum` · `OOP` · `FastMCP` · `Privacy & Compliance`
+
+</div>
 
 ---
 
-### 🚀 Featured Projects
+## `03` · Featured Projects
 
 <!-- FEATURED_PROJECTS:START -->
 <table>
   <tr>
     <td width="50%" valign="top">
+      <sub><b><code>COMPLIANCE · MCP</code></b></sub>
       <h3><a href="https://github.com/Sadeep78/pdpa-audit-mcp">🛡️ PDPA Audit MCP Server</a></h3>
       <p>Open-source compliance &amp; technical hygiene audit toolkit aligned with Sri Lanka&#039;s Personal Data Protection Act (PDPA No. 9 of 2022). Exposes 9 specialized MCP tools with 240+ passing tests.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/FastMCP-8A2BE2?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Compliance-00C853?style=flat-square" />
+        <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=10b981" alt="Python" />
+        <img src="https://img.shields.io/badge/FastMCP-161b22?style=flat-square&logo=anthropic&logoColor=a78bfa" alt="FastMCP" />
+        <img src="https://img.shields.io/badge/PDPA_Audit-0f766e?style=flat-square" alt="PDPA Audit" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/pdpa-audit-mcp?style=flat-square&labelColor=161b22&color=f59e0b" alt="Stars" />
       </p>
-      <p><a href="https://github.com/Sadeep78/pdpa-audit-mcp"><b>View Repository ↗</b></a></p>
+      <a href="https://github.com/Sadeep78/pdpa-audit-mcp"><b>Explore Repository ⟶</b></a>
     </td>
     <td width="50%" valign="top">
+      <sub><b><code>MOBILE · ARCHITECTURE</code></b></sub>
       <h3><a href="https://github.com/Sadeep78/peregrine-geo">🦅 Peregrine Geo</a></h3>
       <p>Enterprise-grade Android mock-location client, kinematic simulation engine &amp; cloud fleet management console built with clean MVI architecture, API 29+ compatibility, and security hardening.</p>
       <p>
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-        <img src="https://img.shields.io/badge/Kinematics-00B0FF?style=flat-square" />
+        <img src="https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=a78bfa" alt="Kotlin" />
+        <img src="https://img.shields.io/badge/Android-161b22?style=flat-square&logo=android&logoColor=10b981" alt="Android" />
+        <img src="https://img.shields.io/badge/Clean_MVI-0e7490?style=flat-square" alt="Clean MVI" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/peregrine-geo?style=flat-square&labelColor=161b22&color=f59e0b" alt="Stars" />
       </p>
-      <p><a href="https://github.com/Sadeep78/peregrine-geo"><b>View Repository ↗</b></a></p>
+      <a href="https://github.com/Sadeep78/peregrine-geo"><b>Explore Repository ⟶</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <sub><b><code>EDTECH · 3D SIMULATION</code></b></sub>
       <h3><a href="https://github.com/Sadeep78/learn-arduino-pro">⚡ Learn Arduino Pro</a></h3>
       <p>Interactive physical computing &amp; Arduino learning web platform featuring real-time electronic circuit simulation, 3D digital twins, and cycle-accurate AVR emulation.</p>
       <p>
-        <img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Three.js-black?style=flat-square&logo=three.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/AVR_Simulation-00979D?style=flat-square&logo=arduino&logoColor=white" />
+        <img src="https://img.shields.io/badge/React_18-161b22?style=flat-square&logo=react&logoColor=06b6d4" alt="React 18" />
+        <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=06b6d4" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Three.js-161b22?style=flat-square&logo=threedotjs&logoColor=f59e0b" alt="Three.js" />
+        <img src="https://img.shields.io/badge/AVR_Sim-0f766e?style=flat-square&logo=arduino&logoColor=white" alt="AVR Simulation" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/learn-arduino-pro?style=flat-square&labelColor=161b22&color=f59e0b" alt="Stars" />
       </p>
-      <p><a href="https://github.com/Sadeep78/learn-arduino-pro"><b>View Repository ↗</b></a></p>
+      <a href="https://github.com/Sadeep78/learn-arduino-pro"><b>Explore Repository ⟶</b></a>
     </td>
     <td width="50%" valign="top">
+      <sub><b><code>SAAS · AI ANALYTICS</code></b></sub>
       <h3><a href="https://github.com/Sadeep78/foodsense">🥗 FoodSense</a></h3>
       <p>AI-powered demand forecasting and perishable food waste analytics SaaS dashboard engineered for restaurants, commercial kitchens, and supermarket chains in Sri Lanka.</p>
       <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/AI_Analytics-FF6F00?style=flat-square" />
+        <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=06b6d4" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=e6edf3" alt="Next.js" />
+        <img src="https://img.shields.io/badge/AI_Forecasting-b45309?style=flat-square" alt="AI Forecasting" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/foodsense?style=flat-square&labelColor=161b22&color=f59e0b" alt="Stars" />
       </p>
-      <p><a href="https://github.com/Sadeep78/foodsense"><b>View Repository ↗</b></a></p>
+      <a href="https://github.com/Sadeep78/foodsense"><b>Explore Repository ⟶</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <sub><b><code>FULL-STACK · WEB</code></b></sub>
       <h3><a href="https://github.com/Sadeep78/travel-website">🌍 Travel Partner Platform</a></h3>
       <p>Full-stack travel management web application featuring interactive destination discovery, tour booking, user authentication, and an administrative control center.</p>
       <p>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-        <img src="https://img.shields.io/badge/REST_API-025E8C?style=flat-square" />
+        <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=10b981" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express.js-161b22?style=flat-square&logo=express&logoColor=e6edf3" alt="Express.js" />
+        <img src="https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=06b6d4" alt="MySQL" />
+        <img src="https://img.shields.io/badge/REST_API-0f766e?style=flat-square" alt="REST API" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/travel-website?style=flat-square&labelColor=161b22&color=f59e0b" alt="Stars" />
       </p>
-      <p><a href="https://github.com/Sadeep78/travel-website"><b>View Repository ↗</b></a></p>
+      <a href="https://github.com/Sadeep78/travel-website"><b>Explore Repository ⟶</b></a>
     </td>
     <td width="50%" valign="top">
+      <sub><b><code>ENTERPRISE · OOP</code></b></sub>
       <h3><a href="https://github.com/Sadeep78/bakery-dashboard">🎂 Bakery & Cake Booking System</a></h3>
       <p>Enterprise bakery ordering platform engineered with clean OOP principles, dynamic cake customizer, real-time inventory management, and role-based access control.</p>
       <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-        <img src="https://img.shields.io/badge/OOP-00599C?style=flat-square" />
+        <img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=f59e0b" alt="Java" />
+        <img src="https://img.shields.io/badge/Spring_Boot-161b22?style=flat-square&logo=springboot&logoColor=10b981" alt="Spring Boot" />
+        <img src="https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=06b6d4" alt="MySQL" />
+        <img src="https://img.shields.io/badge/OOP-0e7490?style=flat-square" alt="OOP" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/bakery-dashboard?style=flat-square&labelColor=161b22&color=f59e0b" alt="Stars" />
       </p>
-      <p><a href="https://github.com/Sadeep78/bakery-dashboard"><b>View Repository ↗</b></a></p>
+      <a href="https://github.com/Sadeep78/bakery-dashboard"><b>Explore Repository ⟶</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sadeep78/vulnpulse">🛡️ VulnPulse</a></h3>
+      <sub><b><code>SECURITY · AUTOMATION</code></b></sub>
+      <h3><a href="https://github.com/Sadeep78/vulnpulse">🔐 VulnPulse</a></h3>
       <p>Vulnerability assessment and automated security audit utility built to scan and track software dependencies and vulnerabilities with real-time insight.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Security-E53935?style=flat-square" />
-        <img src="https://img.shields.io/badge/Automation-43A047?style=flat-square" />
+        <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=10b981" alt="Python" />
+        <img src="https://img.shields.io/badge/AppSec-991b1b?style=flat-square" alt="Security" />
+        <img src="https://img.shields.io/badge/Automation-0f766e?style=flat-square" alt="Automation" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/vulnpulse?style=flat-square&labelColor=161b22&color=f59e0b" alt="Stars" />
       </p>
-      <p><a href="https://github.com/Sadeep78/vulnpulse"><b>View Repository ↗</b></a></p>
+      <a href="https://github.com/Sadeep78/vulnpulse"><b>Explore Repository ⟶</b></a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sadeep78/OneManArmy.exe">⚡ OneManArmy.exe</a></h3>
+      <sub><b><code>HACKATHON · SOLO BUILD</code></b></sub>
+      <h3><a href="https://github.com/Sadeep78/OneManArmy.exe">🚀 OneManArmy.exe</a></h3>
       <p>Rapidly engineered hackathon solo project for CodeFuse 3.0 — high-velocity prototyping, end-to-end execution, and algorithmic problem solving under pressure.</p>
       <p>
-        <img src="https://img.shields.io/badge/CodeFuse_3.0-00E5FF?style=flat-square" />
-        <img src="https://img.shields.io/badge/Rapid_Prototyping-FF9800?style=flat-square" />
-        <img src="https://img.shields.io/badge/Solo_Build-9C27B0?style=flat-square" />
+        <img src="https://img.shields.io/badge/CodeFuse_3.0-0e7490?style=flat-square" alt="CodeFuse 3.0" />
+        <img src="https://img.shields.io/badge/Rapid_Build-b45309?style=flat-square" alt="Rapid Build" />
+        <img src="https://img.shields.io/badge/Solo_Run-161b22?style=flat-square" alt="Solo Build" />
+        <img src="https://img.shields.io/github/stars/Sadeep78/OneManArmy.exe?style=flat-square&labelColor=161b22&color=f59e0b" alt="Stars" />
       </p>
-      <p><a href="https://github.com/Sadeep78/OneManArmy.exe"><b>View Repository ↗</b></a></p>
+      <a href="https://github.com/Sadeep78/OneManArmy.exe"><b>Explore Repository ⟶</b></a>
     </td>
   </tr>
 </table>
@@ -152,123 +220,80 @@
 
 ---
 
-### ⚡ Recent Public Repositories & Activity
+## `04` · Recent Public Repositories
 
 <!-- RECENT_REPOS:START -->
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📌 <a href="https://github.com/Sadeep78/pdpa-audit-mcp">pdpa-audit-mcp</a></h4>
-      <p>Open-source compliance &amp; technical hygiene audit toolkit aligned with Sri Lanka&#039;s Personal Data Protection Act (PDPA ...</p>
-      <p>
-        <img src="https://img.shields.io/badge/-Python-38BDF8?style=flat-square&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/pdpa-audit-mcp?style=flat-square&color=e3b341" alt="Stars" />
-      </p>
-      <small><i>Last active: Nov 9, 2026</i></small>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📌 <a href="https://github.com/Sadeep78/peregrine-geo">peregrine-geo</a></h4>
-      <p>Enterprise-grade Android mock-location client, kinematic simulation engine &amp; cloud fleet management console built wit...</p>
-      <p>
-        <img src="https://img.shields.io/badge/-Kotlin-38BDF8?style=flat-square&logoColor=white" alt="Kotlin" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/peregrine-geo?style=flat-square&color=e3b341" alt="Stars" />
-      </p>
-      <small><i>Last active: Oct 22, 2026</i></small>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📌 <a href="https://github.com/Sadeep78/learn-arduino-pro">learn-arduino-pro</a></h4>
-      <p>Interactive physical computing &amp; Arduino learning web platform featuring real-time electronic circuit simulation, 3D ...</p>
-      <p>
-        <img src="https://img.shields.io/badge/-TypeScript-38BDF8?style=flat-square&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/learn-arduino-pro?style=flat-square&color=e3b341" alt="Stars" />
-      </p>
-      <small><i>Last active: Oct 21, 2026</i></small>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📌 <a href="https://github.com/Sadeep78/foodsense">foodsense</a></h4>
-      <p>AI-powered demand forecasting and perishable food waste analytics SaaS dashboard engineered for restaurants, commerci...</p>
-      <p>
-        <img src="https://img.shields.io/badge/-TypeScript-38BDF8?style=flat-square&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/foodsense?style=flat-square&color=e3b341" alt="Stars" />
-      </p>
-      <small><i>Last active: Oct 20, 2026</i></small>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📌 <a href="https://github.com/Sadeep78/avenza-clothing-website">avenza-clothing-website</a></h4>
-      <p>Modern software solution &amp; open-source engineering project.</p>
-      <p>
-        <img src="https://img.shields.io/badge/-JavaScript-38BDF8?style=flat-square&logoColor=white" alt="JavaScript" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/avenza-clothing-website?style=flat-square&color=e3b341" alt="Stars" />
-      </p>
-      <small><i>Last active: Oct 13, 2026</i></small>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📌 <a href="https://github.com/Sadeep78/vulnpulse">vulnpulse</a></h4>
-      <p>Vulnerability assessment and automated security audit utility built to scan and track software dependencies and vulne...</p>
-      <p>
-        <img src="https://img.shields.io/badge/-Python-38BDF8?style=flat-square&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/github/stars/Sadeep78/vulnpulse?style=flat-square&color=e3b341" alt="Stars" />
-      </p>
-      <small><i>Last active: Sep 29, 2026</i></small>
-    </td>
-  </tr>
-</table>
+| Repository | Summary | Stack | Stars | Updated |
+| :--- | :--- | :---: | :---: | :---: |
+| **[pdpa-audit-mcp](https://github.com/Sadeep78/pdpa-audit-mcp)** | Open-source compliance & technical hygiene audit toolkit aligned with Sri Lanka's Per... | <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logoColor=10b981" alt="Python" /> | <img src="https://img.shields.io/github/stars/Sadeep78/pdpa-audit-mcp?style=flat-square&label=&labelColor=161b22&color=f59e0b" alt="Stars" /> | `Nov 10, 2026` |
+| **[peregrine-geo](https://github.com/Sadeep78/peregrine-geo)** | Enterprise-grade Android mock-location client, kinematic simulation engine & cloud fl... | <img src="https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logoColor=10b981" alt="Kotlin" /> | <img src="https://img.shields.io/github/stars/Sadeep78/peregrine-geo?style=flat-square&label=&labelColor=161b22&color=f59e0b" alt="Stars" /> | `Oct 22, 2026` |
+| **[learn-arduino-pro](https://github.com/Sadeep78/learn-arduino-pro)** | Interactive physical computing & Arduino learning web platform featuring real-time el... | <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logoColor=10b981" alt="TypeScript" /> | <img src="https://img.shields.io/github/stars/Sadeep78/learn-arduino-pro?style=flat-square&label=&labelColor=161b22&color=f59e0b" alt="Stars" /> | `Oct 21, 2026` |
+| **[foodsense](https://github.com/Sadeep78/foodsense)** | AI-powered demand forecasting and perishable food waste analytics SaaS dashboard engi... | <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logoColor=10b981" alt="TypeScript" /> | <img src="https://img.shields.io/github/stars/Sadeep78/foodsense?style=flat-square&label=&labelColor=161b22&color=f59e0b" alt="Stars" /> | `Oct 20, 2026` |
+| **[avenza-clothing-website](https://github.com/Sadeep78/avenza-clothing-website)** | Modern responsive e-commerce web application crafted for fashion and apparel browsing. | <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logoColor=10b981" alt="JavaScript" /> | <img src="https://img.shields.io/github/stars/Sadeep78/avenza-clothing-website?style=flat-square&label=&labelColor=161b22&color=f59e0b" alt="Stars" /> | `Oct 13, 2026` |
+| **[vulnpulse](https://github.com/Sadeep78/vulnpulse)** | Vulnerability assessment and automated security audit utility built to scan and track... | <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logoColor=10b981" alt="Python" /> | <img src="https://img.shields.io/github/stars/Sadeep78/vulnpulse?style=flat-square&label=&labelColor=161b22&color=f59e0b" alt="Stars" /> | `Sep 30, 2026` |
 <!-- RECENT_REPOS:END -->
 
 ---
 
-### 🎯 Key Focus Areas & Continuous Learning
+## `05` · Engineering Pulse & Analytics
 
-| 📌 Areas of Expertise | 🌱 Currently Exploring & Upskilling |
+<div align="center">
+
+<!-- Full-width Contribution Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sadeep78&bg_color=0d1117&color=10b981&line=10b981&point=f59e0b&area=true&area_color=10b981&hide_border=true&custom_title=Contribution%20Pulse" alt="Contribution Pulse" width="100%" />
+
+<br/><br/>
+
+<!-- Stats + Donut Languages -->
+<img src="https://github-stats-extended.vercel.app/api?username=Sadeep78&show_icons=true&count_private=true&bg_color=0d1117&title_color=10b981&text_color=c9d1d9&icon_color=f59e0b&ring_color=10b981&hide_border=true" alt="Sadeep's GitHub Stats" width="52%" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sadeep78&layout=donut&bg_color=0d1117&title_color=10b981&text_color=c9d1d9&hide_border=true" alt="Top Languages" width="44%" />
+
+<br/><br/>
+
+<!-- Streak Stats -->
+<img src="https://streak-stats.demolab.com?user=Sadeep78&background=0d1117&border=10b981&stroke=1f2937&ring=10b981&fire=f59e0b&currStreakNum=ecfdf5&sideNums=ecfdf5&currStreakLabel=10b981&sideLabels=8b949e&dates=8b949e&hide_border=true" alt="GitHub Streak" width="90%" />
+
+<br/><br/>
+
+<!-- Daily Engineering Quote -->
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="Dev Quote" />
+
+</div>
+
+---
+
+## `06` · Focus & Horizon
+
+| Strength Pillars | Currently Exploring |
 | :--- | :--- |
-| • **Relational Database Design**: Complex query optimization, index tuning, and normalization.<br/>• **System Analysis & Modeling**: UML architecture, ERDs, sequence diagrams, and workflows.<br/>• **Full-Stack Engineering**: Developing secure RESTful APIs using Spring Boot and Node.js. | • **Microservices Architecture**: Service decomposition and API gateways.<br/>• **Cloud & Containerization**: Dockerizing applications and AWS cloud fundamentals.<br/>• **CI/CD Pipelines**: Automated testing, linting, and GitHub Actions deployments. |
+| **Database & System Architecture** — Normalization, indexing, ERDs & UML blueprints | **Microservices & Event-Driven Design** — API gateways, service decomposition & resilience |
+| **Agile Product Delivery** — Stakeholder comms, Scrum ceremonies & roadmap clarity | **Cloud-Native & DevOps** — Docker, CI/CD pipelines & cloud deployment fundamentals |
+| **Secure Full-Stack Builds** — RESTful APIs, automated testing & PDPA technical checks | **AI-Assisted Engineering** — Model Context Protocol (MCP) & intelligent analytics |
 
 ---
 
-### 📊 GitHub Analytics & Activity
-
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Sadeep78&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sadeep's GitHub Stats" width="49%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sadeep78&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="45%" />
-</div>
-
-<div align="center">
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=Sadeep78&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="95%" />
-</div>
-
----
-
-### ☕ Support My Work
+## `07` · Support & Connect
 
 <div align="center">
 
 <a href="https://buymeacoffee.com/Sadeep78" target="_blank">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50" style="height: 50px !important;" />
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="44" />
 </a>
 
-<p>If you like my projects or find my open-source work helpful, consider buying me a coffee to support my journey! ☕✨</p>
-
-</div>
-
----
-
-### 🤝 Connect & Collaborate
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sadeep-sasanka-618a951b8)
-[![Personal Portfolio](https://img.shields.io/badge/Personal_Portfolio-7B2CBF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sadeep.vercel.app/)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/Sadeep78)
-[![Email Me](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sasankasadeep78@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sadeep78)
+<p><sub>Enjoy my open-source tools or architecture work? Fuel the next build with a coffee! ☕</sub></p>
 
 <br/>
 
-> *"Designing robust systems where structured logic meets real-world execution."*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=06b6d4)](https://linkedin.com/in/sadeep-sasanka-618a951b8)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=10b981)](https://sadeep.vercel.app/)
+[![Email](https://img.shields.io/badge/Email_Me-161b22?style=for-the-badge&logo=gmail&logoColor=f59e0b)](mailto:sasankasadeep78@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=e6edf3)](https://github.com/Sadeep78)
+
+<br/>
+
+<sub><i>"Where structured logic meets clean execution."</i></sub>
 
 </div>
+
+<!-- Footer Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:0f766e,100:042f2e&height=110&section=footer" width="100%" alt="Footer Wave" />
