@@ -1,6 +1,6 @@
 # README Theme Backups
 
-This folder stores your previous GitHub profile README themes so you can switch back anytime.
+This folder stores all your previous GitHub profile README themes so you can switch between them anytime.
 
 ## Available Backups
 1. **`tokyo-night/`** — Original Tokyo Night blue/purple theme
@@ -12,6 +12,9 @@ This folder stores your previous GitHub profile README themes so you can switch 
 3. **`cyber-terminal/`** — Matrix Cyber-Terminal hacker theme
    - Git Branch: `backup/cyber-terminal-theme`
    - Git Tag: `v3-cyber-terminal-backup`
+4. **`bento-daylight/`** — Light-mode Bento Daylight trending theme
+   - Git Branch: `backup/bento-daylight-theme`
+   - Git Tag: `v4-bento-daylight-backup`
 
 ## How to Restore a Theme
 
