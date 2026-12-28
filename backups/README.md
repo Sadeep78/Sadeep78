@@ -6,14 +6,17 @@ This folder stores your previous GitHub profile README themes so you can switch 
 1. **`tokyo-night/`** — Original Tokyo Night blue/purple theme
    - Git Branch: `backup/tokyo-night-theme`
    - Git Tag: `v1-tokyo-night-backup`
-2. **`emerald-obsidian/`** — Emerald Obsidian sleek executive theme
+2. **`emerald-obsidian/`** — Emerald Obsidian sleek dark executive theme
    - Git Branch: `backup/emerald-obsidian-theme`
    - Git Tag: `v2-emerald-obsidian-backup`
+3. **`cyber-terminal/`** — Matrix Cyber-Terminal hacker theme
+   - Git Branch: `backup/cyber-terminal-theme`
+   - Git Tag: `v3-cyber-terminal-backup`
 
 ## How to Restore a Theme
 
 ### Option 1: Git CLI (Fastest)
-Replace `<branch>` with `backup/tokyo-night-theme` or `backup/emerald-obsidian-theme`:
+Replace `<branch>` with one of the backup branches above:
 ```bash
 git checkout <branch> -- README.md .github/scripts/update-readme.js
 git commit -m "chore: restore saved README theme"
